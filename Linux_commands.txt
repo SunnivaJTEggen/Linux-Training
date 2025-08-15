@@ -1,0 +1,83 @@
+Commands for dealing with directories: 
+- $ man --> Show the manual of a command
+Example: $ man man --> Shows the manual of the man command
+
+- $ pwd --> Print the name of the working directory
+
+- $ cd --> Change directory
+Example 1: $ cd /home --> Goes to home directory
+Example 2: $ cd --> Goes back to home directory by default
+
+- $ ls --> List the contents of the directory
+  $ ls -a --> a = all, shows also hidden files
+  $ ls -l --> l = long, puts the result in a table
+  $ ls -la --> la = long all, puts all the files in a table
+  $ ls -lah --> h = human readable format
+
+- $ mkdir --> make directory
+Example 1: $ mkdir Test --> Creates a directory called "Test"
+Example 2: $ mkdir Linux/Ubuntu/Sunni --> Creates a directory called "Linux" containing a directory called "Ubuntu", containing a directory called "Sunni"
+
+- $ rmdir --> Remove empty directory 
+Example: $rmdir Test2 --> Removed "Test2"
+  $ rmdir -p --> Remove non empty directory
+Example: $rmdir -p Linux/Ubuntu/Sunni --> Removed the three directories
+
+
+In Linux, files names are case sensitive (not like Windows).
+In Linux, everything is considered a file, even directories.
+
+
+Commands for dealing with files: 
+- $ file --> Determine the file type
+Example: $ file README.md --> Determines the file type of README.md
+
+- $ touch --> Mostly used to create a file
+Example 1: $ touch file1.txt --> Creates file "file1.txt"
+Example 2: $ touch file2.txt file3.txt --> Creates files "file2.txt" "file3.txt"
+
+- $ rm --> Remove a file or directory
+Example 1: $ rm file1.txt --> Removes "file1.txt"
+Example 2: $ rm file2.txt file3.txt --> Removes "file2.txt" and "file3.txt"
+Example 3: $ rm -rf Test --> Removes the directory, using the recursive option and the force option
+
+- $ cp --> Copy files and directories
+Example 1: $ cp file1.txt file1cp.txt --> Copies "file1.txt", naming the copy "file1cp.txt"
+Example 2: $ cp file1.txt /home/sunni/Documents/ --> Copies "file1.txt" and pastes it in the given location
+Example 3: $ cp -r test testcp --> Copies the directory (with its contents), naming the copy "testcp"
+
+- $ mv --> Move and/or rename file
+Example 1: $ mv file1.txt file2.txt --> Renames the file
+Example 2: $ mv file2.txt Test/file3.txt --> Moves the file to the "Test" directory and renames it
+Example 3: $ mv testcp testpc --> Renames the directory
+
+
+Working with file contents: 
+- $ head: Output the first part of a file 
+Example: $ head README.md --> Outputs the first part of "README.md"
+
+- $ tail: Output the last part if a file
+Example: $ tail README.md --> Outputs the last part of "README.md"
+
+- $ cat --> Concatenate files and print on the standard output. Often used to print out the full file.
+Example 1: $ cat site.yml --> Prints out the whole contents of "site.yml"
+Example 2: $ cat text1.txt text2.txt text3.txt --> Concatenates all the files' textx and prints them
+Example 3: $ cat text1.txt text2.txt text3.txt > all.txt --> Writes all the three files' texts to the created "all.txt" file
+Example 4: $ cat > file1.txt lalala Ctrl+D --> Creates "file.txt". User writes "lalala" to it, then presses Ctrl+D
+Example 5: $ cat file1.txt > file2.txt --> Copes "file1-txt" and names the copy "file2.txt"
+
+- $ more --> For tabbing through different pages, very useful when working on a big file 
+Example: § more file1.txt
+
+- $ less --> Opposite of more
+
+
+Networking: 
+- $ ifconfig --> Configure a network interface. This command is being replaced by command ip
+
+sudo --> super user do   
+
+
+
+Any--> 0612551745 
+	
